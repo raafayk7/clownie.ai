@@ -22,6 +22,7 @@
     "@mastra/libsql": "^0.14.0",
     "@mastra/loggers": "^0.10.11",
     "@mastra/memory": "^0.14.4",
+    "dotenv": "^17.2.2",
     "langfuse-vercel": "^3.38.5",
     "zod": "^3.25.76"
   },

@@ -47,8 +47,24 @@ Optional topic or keyword (defaults to “surprise me”)
 
 ## Current Plan of action
 
-1. Create joke telling agent
-2. Create LLM judge for evaluation
-3. Create a set of test prompts on which the agent will generate jokes
-4. Evaluate using LLM judge
-5. try for different LLM models
+### Phase 1: Foundation (Start Here)
+1. Set up basic joke generation agent - Get one joke format working first
+2. Create simple test cases - Maybe 5-10 test prompts to validate basic functionality
+3. Add Langfuse tracing - See how your agent performs end-to-end
+
+### Phase 2: Enhancement
+4. Add multiple joke formats - Expand from one format to all four
+5. Implement joke polishing step - This is where you'll learn about prompt engineering
+6. Create LLM judge - Start with simple 1-10 rating
+
+### Phase 3: Evaluation & Comparison
+7. Build comprehensive test suite - 20-50 diverse test cases
+8. Run evaluations - Compare joke quality across different models
+9. Analyze results - Learn what makes jokes "good" according to your judge
+
+## Recommended Models for Testing
+1. **GPT-4o** (OpenAI) - Excellent creativity and humor understanding
+2. **Claude 3.5 Sonnet** (Anthropic) - Superior reasoning, great for LLM judge
+3. **Gemini 1.5 Pro** (Google) - Good balance of creativity and cost-effectiveness
+4. **GPT-4o Mini** (OpenAI) - Perfect for development and testing (cheap, fast)
+5. **Llama 3.1 70B** (Meta) - Open source option via Ollama/OpenRouter
