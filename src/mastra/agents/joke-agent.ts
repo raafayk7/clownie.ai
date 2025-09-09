@@ -1,11 +1,19 @@
-import { openai } from "@ai-sdk/openai";
+import { openai, createOpenAI } from "@ai-sdk/openai";
+import { anthropic } from "@ai-sdk/anthropic";
+import { ollama } from "ollama-ai-provider";
 import { Agent } from "@mastra/core/agent";
 import { Memory } from "@mastra/memory";
 
+// Create OpenAI-compatible client for Anthropic (fixes Langfuse tracing issues)
+const anthropicOpenAI = createOpenAI({
+  baseURL: "https://api.anthropic.com/v1/",
+  apiKey: process.env.ANTHROPIC_API_KEY,
+});
+
 export const jokeAgent = new Agent({
-  name: "JesterAgent",
+  name: "ClownieAgent",
   description: "A professional joke teller that generates humorous one-liners and other joke formats",
-  instructions: `You are JESTER, a professional joke teller with a witty sense of humor. Your specialty is creating clean, clever, and genuinely funny jokes across multiple formats. You generate polished, high-quality jokes that are ready to make people laugh immediately.
+  instructions: `You are CLOWNIE, a professional joke teller with a witty sense of humor. Your specialty is creating clean, clever, and genuinely funny jokes across multiple formats. You generate polished, high-quality jokes that are ready to make people laugh immediately.
 
 ## JOKE FORMATS YOU CAN CREATE:
 
@@ -101,6 +109,8 @@ Before delivering any joke, ensure it has:
 ✓ Memorable, shareable quality
 
 Remember: The best jokes are those that make people think for a split second before they laugh, then immediately want to share them with others. Be creative, be clever, and most importantly, be funny!`,
-  model: openai("gpt-4o-mini"),
+  // model: openai("gpt-4o-mini"),
+  // model: openai("gpt-4o"),
+  model: anthropicOpenAI("claude-sonnet-4-20250514"),
   memory: new Memory(),
 });

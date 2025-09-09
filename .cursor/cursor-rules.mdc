@@ -5,7 +5,7 @@ alwaysApply: true
 
 ## Intro
 
-I am a beginner backend software engineer looking to create an AI Joke teller - **JESTER**
+I am a beginner backend software engineer looking to create an AI Joke teller - **CLOWNIE**
 
 ## Ground Rules
 
@@ -63,8 +63,6 @@ Optional topic or keyword (defaults to “surprise me”)
 9. Analyze results - Learn what makes jokes "good" according to your judge
 
 ## Recommended Models for Testing
-1. **GPT-4o** (OpenAI) - Excellent creativity and humor understanding
-2. **Claude 3.5 Sonnet** (Anthropic) - Superior reasoning, great for LLM judge
-3. **Gemini 1.5 Pro** (Google) - Good balance of creativity and cost-effectiveness
-4. **GPT-4o Mini** (OpenAI) - Perfect for development and testing (cheap, fast)
-5. **Llama 3.1 70B** (Meta) - Open source option via Ollama/OpenRouter
+1. **GPT-4o Mini** (OpenAI) - Perfect for development and testing (cheap, fast)
+2. **GPT-4o** (OpenAI) - Excellent creativity and humor understanding
+3. **Claude 3.5 Sonnet** (Anthropic) - Superior reasoning, great for LLM judge
