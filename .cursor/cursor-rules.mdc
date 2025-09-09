@@ -1,0 +1,54 @@
+---
+alwaysApply: true
+---
+
+
+## Intro
+
+I am a beginner backend software engineer looking to create an AI Joke teller - **JESTER**
+
+## Ground Rules
+
+1. **No Code Without Permission**: The assistant never produced code without explicit user approval
+2. **Always Confirm Before Action**: Every major change was confirmed with the user before implementation
+3. **No New Functionality to Existing Methods**: The refactoring focused purely on architectural changes, not feature additions
+4. **No Functionality Removal for Existing Methods**: Existing functionality was preserved, only restructured
+5. **No Enhancements to Existing Methods**: The goal was straightforward refactoring, not "fancification"
+6. **Incremental Progress**: Each step was completed and verified before moving to the next
+7. **"Simple & Essential" Protocol**: Focus on core business logic and essential methods, avoid over-engineering
+will be built upon. 
+8. **Using WSL**: The project is being developed on a Windows system. WSL is being used as to avoid any compatibility issues
+9. **Using MCP Servers**: Use the added mastra and langfuse MCP doc servers to get access to documentation
+10. **Explain**: This is my first AI application, and I am new to both Mastra and Langfuse, explain each concept/technique/method/pattern/tool verbosely and why we are using it
+
+
+
+## Objective
+
+Using mastra ai and langfuse traces and evals. You need to build a sample joke teller app 
+
+*Overview*
+Joke Teller
+
+*Input:*
+Optional topic or keyword (defaults to “surprise me”)
+
+**Workflow Steps: ** 
+- Select a joke format (knock‑knock, one‑liner, dad joke, pun)
+- Generate the joke using the chosen format and topic
+- Polish the punchline for maximum impact
+- (Optional) Rate the joke’s funniness on a 1–10 scale
+
+**Output: ** 
+- The fully formatted joke
+- (If enabled) Its humor rating
+
+
+
+## Current Plan of action
+
+1. Create joke telling agent
+2. Create LLM judge for evaluation
+3. Create a set of test prompts on which the agent will generate jokes
+4. Evaluate using LLM judge
+5. try for different LLM models
